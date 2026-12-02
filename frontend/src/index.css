@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@theme {
+  --color-vulture-bg: #0a0e1a;
+  --color-vulture-surface: #0f172a;
+  --color-vulture-border: #1e293b;
+  --color-vulture-border-light: #334155;
+  --color-vulture-text: #f8fafc;
+  --color-vulture-muted: #94a3b8;
+  --color-vulture-muted-dark: #64748b;
+  --color-vulture-primary: #3b82f6;
+  --color-vulture-primary-light: #60a5fa;
+  --color-vulture-success: #22c55e;
+  --color-vulture-warning: #eab308;
+  --color-vulture-danger: #ef4444;
+  --color-vulture-orange: #f97316;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-vulture-bg);
+    color: var(--color-vulture-text);
+  }
+  
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: var(--color-vulture-surface);
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-vulture-border-light);
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+  }
+}
+
+@layer components {
+  .vulture-card {
+    background-color: var(--color-vulture-surface);
+    border: 1px solid var(--color-vulture-border);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  
+  .vulture-btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .vulture-btn-primary {
+    background-color: var(--color-vulture-primary);
+    color: white;
+  }
+  
+  .vulture-btn-primary:hover {
+    background-color: #2563eb;
+  }
+  
+  .vulture-btn-danger {
+    border: 1px solid var(--color-vulture-danger);
+    color: var(--color-vulture-danger);
+  }
+  
+  .vulture-btn-danger:hover {
+    background-color: var(--color-vulture-danger);
+    color: white;
+  }
+  
+  .vulture-btn-ghost {
+    color: var(--color-vulture-muted);
+  }
+  
+  .vulture-btn-ghost:hover {
+    color: var(--color-vulture-text);
+  }
+  
+  .vulture-input {
+    width: 100%;
+    padding: 10px 16px;
+    background-color: var(--color-vulture-bg);
+    border: 1px solid var(--color-vulture-border-light);
+    border-radius: 8px;
+    color: var(--color-vulture-text);
+    font-size: 0.875rem;
+  }
+  
+  .vulture-input::placeholder {
+    color: var(--color-vulture-muted-dark);
+  }
+  
+  .vulture-input:focus {
+    outline: none;
+    border-color: var(--color-vulture-primary);
+    ring: 1px solid var(--color-vulture-primary);
+  }
+  
+  .vulture-label {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--color-vulture-muted-dark);
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+  
+  .vulture-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+  }
+  
+  .vulture-table th {
+    text-align: left;
+    padding: 10px 12px;
+    color: var(--color-vulture-muted);
+    font-weight: 600;
+    border-bottom: 1px solid var(--color-vulture-border-light);
+  }
+  
+  .vulture-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--color-vulture-border);
+  }
+}
